@@ -26,6 +26,7 @@ Using a boot.dev walkthrough for how to do this. May come with customizations la
     - uv add google-genai==1.12.1
 - dotenv
     - uv add python-dotenv
+- using google ai studio
 
 ## Running Instructions
 
