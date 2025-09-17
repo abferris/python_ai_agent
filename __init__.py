@@ -1,4 +1,0 @@
-config = {
-    "version": "1.0",
-    "debug": True,
-}
